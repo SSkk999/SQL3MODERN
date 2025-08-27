@@ -1,0 +1,30 @@
+﻿@model Product
+
+
+<h1 class="text-center mb-3">Створення продукту</h1>
+<form asp-action="Create" method="post" class="w-50 m-auto p-3">
+    <div class="form-group w-50 m-auto">
+        <label for="Name" class="form-label">Назва</label>
+        <input asp-for="Name" name="Name" class="form-control" type="text" />
+
+        <label for="Description" class="form-label">Description</label>
+        <input asp-for="Description" class="form-control" type="text" />
+
+        <label for="Price" class="form-label">Price</label>
+        <input asp-for="Price"  class="form-control" type="text" />
+
+        <label for="Image" class="form-label">Image</label>
+        <input asp-for="Image"  class="form-control" type="text" />
+
+        <label for="Amount" class="form-label">Amount</label>
+        <input asp-for="Amount"  class="form-control" type="text" />
+
+        <label for="Category.Name" class="form-label">Category-name</label>
+        <input asp-for="Category.Name" class="form-control" type="text" />
+
+    </div>
+    <div class="w-50 m-auto d-flex">
+        <input class="btn btn-success flex-grow-1 mx-1 my-3" type="submit" value="Створити" />
+        <a asp-action="Index" class="btn btn-dark flex-grow-1 mx-1 my-3">Повернутися</a>
+    </div>
+</form>
